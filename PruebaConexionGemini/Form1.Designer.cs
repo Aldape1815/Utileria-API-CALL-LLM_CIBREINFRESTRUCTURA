@@ -49,7 +49,7 @@
             // 
             // btnEnviar
             // 
-            this.btnEnviar.Location = new System.Drawing.Point(677, 486);
+            this.btnEnviar.Location = new System.Drawing.Point(807, 482);
             this.btnEnviar.Name = "btnEnviar";
             this.btnEnviar.Size = new System.Drawing.Size(122, 35);
             this.btnEnviar.TabIndex = 1;
@@ -60,9 +60,9 @@
             // txtInput
             // 
             this.txtInput.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtInput.Location = new System.Drawing.Point(295, 491);
+            this.txtInput.Location = new System.Drawing.Point(352, 485);
             this.txtInput.Name = "txtInput";
-            this.txtInput.Size = new System.Drawing.Size(366, 26);
+            this.txtInput.Size = new System.Drawing.Size(409, 26);
             this.txtInput.TabIndex = 2;
             // 
             // contextMenuStrip1
@@ -78,7 +78,7 @@
             this.txtRespuestaCompleta.Location = new System.Drawing.Point(295, 48);
             this.txtRespuestaCompleta.Name = "txtRespuestaCompleta";
             this.txtRespuestaCompleta.ReadOnly = true;
-            this.txtRespuestaCompleta.Size = new System.Drawing.Size(504, 420);
+            this.txtRespuestaCompleta.Size = new System.Drawing.Size(655, 420);
             this.txtRespuestaCompleta.TabIndex = 6;
             this.txtRespuestaCompleta.Text = "";
             // 
@@ -100,7 +100,7 @@
             this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Wide Latin", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.SystemColors.HotTrack;
-            this.label2.Location = new System.Drawing.Point(393, 26);
+            this.label2.Location = new System.Drawing.Point(447, 26);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(314, 19);
             this.label2.TabIndex = 8;
@@ -111,7 +111,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(823, 540);
+            this.ClientSize = new System.Drawing.Size(962, 540);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.txtRespuestaCompleta);
